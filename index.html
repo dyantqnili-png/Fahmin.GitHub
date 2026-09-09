@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TimeSaver - Deep Work & Pomodoro App</title>
+    <!-- CSS faylı -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header Bölməsi -->
+    <header class="header">
+      <div class="container">
+        <h1 class="app-title" style="color: #ba4b0f">TimeSaver</h1>
+        <hr class="divider" />
+        <p class="app-description" style="color: #555555">
+          <strong>
+            <i>
+              Master your focus with the Pomodoro technique and block out
+              distractions. Enter the zone of deep work and make every second
+              count.
+            </i>
+          </strong>
+        </p>
+        <nav class="navbar">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#timer" class="nav-link">Timer</a>
+            </li>
+            <li class="nav-item">
+              <a href="#blocker" class="nav-link">Blocker</a>
+            </li>
+            <li class="nav-item">
+              <a href="#stats" class="nav-link">Stats</a>
+            </li>
+            <li class="nav-item">
+              <a href="#settings" class="nav-link">Settings</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Əsas Məzmun Bölməsi -->
+    <main class="main-content">
+      <!-- Pomodoro Timer Section -->
+      <section id="timer" class="section timer-section">
+        <div class="container">
+          <h2 class="section-title">Focus Timer</h2>
+          <div class="timer-display" aria-live="polite">
+            <span id="minutes">25</span>
+            :
+            <span id="seconds">00</span>
+          </div>
+          <div class="timer-controls">
+            <button id="start-btn" class="btn btn-primary">Start</button>
+            <button id="pause-btn" class="btn btn-secondary">Pause</button>
+            <button id="reset-btn" class="btn btn-danger">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider" />
+
+      <!-- App/Website Blocker Section -->
+      <section id="blocker" class="section blocker-section">
+        <div class="container">
+          <h2 class="section-title">Deep Work Blocker</h2>
+          <p class="section-desc">
+            Block distracting applications and websites during your focus
+            sessions.
+          </p>
+
+          <div class="blocker-form">
+            <input
+              type="text"
+              id="app-input"
+              class="form-input"
+              placeholder="e.g., instagram.com or Discord"
+              autocomplete="off"
+            />
+            <button id="add-block-btn" class="btn btn-primary">
+              Block App
+            </button>
+          </div>
+
+          <ul id="blocked-list" class="blocked-items-list">
+            <!-- JavaScript buraya dinamik olaraq elementlər əlavə edəcək -->
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Bölməsi (Peşəkar görünüş üçün) -->
+    <footer class="footer">
+      <div class="container">
+        <hr class="footer-divider" />
+        <div
+          class="footer-content"
+          style="text-align: center; color: #777; padding: 20px 0"
+        >
+          <p>&copy; 2026 TimeSaver. Built for Deep Work & Productivity.</p>
+          <p style="font-size: 14px; margin-top: 5px">
+            <a
+              href="https://github.com"
+              target="_blank"
+              style="color: #ba4b0f; text-decoration: none"
+            >
+              GitHub Repository
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript faylı -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
